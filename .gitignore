@@ -1,0 +1,27 @@
+# Unreal Engine build artifacts
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# IDE
+.vscode/
+.idea/
+*.xcworkspace/
+*.xcodeproj/
+
+# Build files
+*.dylib
+*.so
+*.dll
+*.pdb
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~

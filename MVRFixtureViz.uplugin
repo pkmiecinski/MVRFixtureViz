@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 6,
+	"VersionName": "1.5.0",
+	"FriendlyName": "MVR Fixture Visualizer",
+	"Description": "Generic DMX fixture visualizer and NDI video screen receiver for MVR-imported stages.",
+	"Category": "Virtual Production",
+	"CreatedBy": "Pawel Kmiecinski",
+	"CreatedByURL": "https://github.com/pkmiecinski/MVRFixtureViz",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MVRFixtureViz",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "DMXEngine",
+			"Enabled": true
+		},
+		{
+			"Name": "DMXProtocol",
+			"Enabled": true
+		}
+	]
+}
